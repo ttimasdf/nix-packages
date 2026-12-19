@@ -7,7 +7,7 @@ index 0f41f2f..df24296 100644
          {SwitchToInternal, i18nd("kscreen_common", "Only use built-in screen"), QStringLiteral("osd-shutd-screen")},
          {Clone, i18nd("kscreen_common", "Mirror screens"), QStringLiteral("osd-duplicate")},
 -        {ExtendLeft, i18nd("kscreen_common", "Extend to left of built-in screen"), QStringLiteral("osd-sbs-left")},
-+        {ExtendUp, i18nd("kscreen_common", "Extend above built-in screen"), QStringLiteral("view-split-top-bottom")},
++        {ExtendUp, i18nd("kscreen_common", "Extend above built-in screen"), QStringLiteral("osd-extend-up")},
          {ExtendRight, i18nd("kscreen_common", "Extend to right of built-in screen"), QStringLiteral("osd-sbs-sright")},
          {NoAction, i18nd("kscreen_common", "Leave unchanged"), QStringLiteral("dialog-cancel")},
      };

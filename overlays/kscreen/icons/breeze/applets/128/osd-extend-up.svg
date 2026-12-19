@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#7B7C7E;
+      }
+      .ColorScheme-Background{
+        color:#EFF0F1;
+      }
+      .ColorScheme-Accent{
+        color:#3DAEE6;
+      }
+      .ColorScheme-ButtonText{
+        color:#7B7C7E;
+      }
+</style>
+    <g style="fill:none" id="osd-extend-up">
+      <rect height="128" width="128" x="0" y="0" style="fill:none"/>
+      <path style="fill:currentColor;fill-rule:evenodd;stroke:none" class="ColorScheme-Accent" d="M40 35h48v8h-48z M40 43h1v1h-1z M87 43h1v1h-1z M40 44h48v1h-48z M40 45h1v2h-1z M87 45h1v2h-1z M46 45h1v2h-1z M40 57h1v14h-1z M87 57h1v14h-1z M46 57h1v14h-1z M40 71h48v1h-48z M78 39C78 39.5523 77.5523 40 77 40C76.4477 40 76 39.5523 76 39C76 38.4477 76.4477 38 77 38C77.5523 38 78 38.4477 78 39Z M82 39C82 39.5523 81.5523 40 81 40C80.4477 40 80 39.5523 80 39C80 38.4477 80.4477 38 81 38C81.5523 38 82 38.4477 82 39Z M86 39C86 39.5523 85.5523 40 85 40C84.4477 40 84 39.5523 84 39C84 38.4477 84.4477 38 85 38C85.5523 38 86 38.4477 86 39Z"/>
+      <path style="fill:currentColor;fill-rule:nonzero;stroke:none" class="ColorScheme-Text" d="M26 23h76v1h-76z M26 23h1v26h-1z M101 23h1v26h-1z M28 25h72v1h-72z M28 25h1v24h-1z M99 25h1v24h-1z M26 52h76v1h-76z M26 52h1v44h-1z M101 52h1v44h-1z M26 95h76v1h-76z M28 54h72v1h-72z M28 54h1v40h-1z M99 54h1v40h-1z M28 93h72v1h-72z M59 96h1v8h-1z M68 96h1v8h-1z M51 104h26v1h-26z"/>
+    </g>
+</svg>

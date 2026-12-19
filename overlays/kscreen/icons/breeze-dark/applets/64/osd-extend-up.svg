@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#FCFCFC;
+      }
+      .ColorScheme-Background{
+        color:#2A2E32;
+      }
+      .ColorScheme-Accent{
+        color:#3DAEE6;
+      }
+      .ColorScheme-ButtonText{
+        color:#FCFCFC;
+      }
+</style>
+    <g style="fill:none" id="osd-extend-up">
+      <rect height="64" width="64" x="0" y="0" style="fill:none"/>
+      <path style="fill:currentColor;fill-rule:evenodd;stroke:none" class="ColorScheme-Accent" d="M20 16h24v4h-24z M20 20h1v1h-1z M43 20h1v1h-1z M20 21h24v1h-24z M20 22h1v1h-1z M43 22h1v1h-1z M23 22h1v1h-1z M38 17h1v1h-1z M40 17h1v1h-1z M42 17h1v1h-1z M20 28h1v6h-1z M43 28h1v6h-1z M23 28h1v6h-1z M20 34h24v1h-24z "/>
+      <path style="fill:currentColor;fill-rule:nonzero;stroke:none" class="ColorScheme-Text" d="M13 11h38v1h-38z M13 11h1v13h-1z M50 11h1v13h-1z M13 26h38v1h-38z M13 26h1v22h-1z M50 26h1v22h-1z M13 47h38v1h-38z M29 48h1v4h-1z M34 48h1v4h-1z M25 52h14v1h-14z"/>
+    </g>
+</svg>
