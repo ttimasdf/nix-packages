@@ -1,0 +1,30 @@
+{
+  "packages": {
+    "assets": {
+      "aarch64-linux": {
+        "asset": "openshell_arm64.deb",
+        "hash": "sha256-pIrLfOnX2G5J9cxN2Kpjs11CCpXOuNmG0lXeBdRyh38="
+      },
+      "x86_64-linux": {
+        "asset": "openshell_amd64.deb",
+        "hash": "sha256-EO6G4sHeEllNRknuMoiCZ7KlkrJ7AQs94TIi0TzMNA0="
+      }
+    },
+    "tag": "prereleases",
+    "version": "0.1.14-pre.2"
+  },
+  "prover": {
+    "assets": {
+      "aarch64-linux": {
+        "asset": "openshell-prover-aarch64-unknown-linux-musl.tar.gz",
+        "hash": "sha256-weOiUZgACmMXH8CN255KG2Xexa2p8JRt8s4mgmSYIxo="
+      },
+      "x86_64-linux": {
+        "asset": "openshell-prover-x86_64-unknown-linux-musl.tar.gz",
+        "hash": "sha256-zvZ3nuoy5Ek3nmZPFQ62RfGhRCLZmAc7ywjDAdKIsHI="
+      }
+    },
+    "tag": "v0.1.13",
+    "version": "0.1.13"
+  }
+}
